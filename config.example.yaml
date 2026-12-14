@@ -1,0 +1,10 @@
+# Example observation shape only. Never commit real probe targets,
+# markers, or exit identities; keep the real file out of version control.
+previous_trusted_value: "example-exit-a"
+result:
+  value: "example-exit-b"
+  path_evidence:
+    bypass_flag: false
+    via_expected_channel: true
+    observed_marker: "example-marker"
+    expected_marker: "example-marker"
